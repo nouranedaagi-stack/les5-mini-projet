@@ -1,0 +1,90 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(120deg, #e2f2ee, #e7eaff);
+    font-family: Arial;
+    color: #263b4b;
+}
+
+.container {
+    width: 90%;
+    max-width: 500px;
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px #0002;
+}
+
+h1, .resultat h3 {
+    color: #318a78;
+}
+
+label {
+    display: block;
+    margin: 15px 0 7px;
+}
+
+input, select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.unites {
+    display: grid;
+    grid-template-columns: 1fr 45px 1fr;
+    gap: 10px;
+    align-items: end;
+}
+
+#inverse {
+    margin-bottom: 1px;
+    background: #e2f2ee;
+    color: #318a78;
+    font-size: 22px;
+}
+
+button {
+    border: none;
+    border-radius: 8px;
+    padding: 12px;
+    cursor: pointer;
+}
+
+#convertir {
+    width: 100%;
+    margin-top: 20px;
+    background: #318a78;
+    color: white;
+}
+
+.resultat {
+    background: #eaf5f1;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+#resultat {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+#erreur {
+    color: red;
+}
+
+@media(max-width: 480px) {
+    .container {
+        padding: 22px;
+    }
+}
