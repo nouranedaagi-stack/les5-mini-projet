@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Ma To-Do List</h1>
+    <p>Organisez vos tâches facilement.</p>
+
+    <form id="formulaire">
+        <input type="text" id="tache" placeholder="Ajouter une tâche">
+        <button type="submit">Ajouter</button>
+    </form>
+
+    <h3 id="nombre">0 tâche restante</h3>
+
+    <div class="filtres">
+        <button id="toutes">Toutes</button>
+        <button id="actives">Actives</button>
+        <button id="terminees">Terminées</button>
+    </div>
+
+    <ul id="liste"></ul>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
