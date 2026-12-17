@@ -1,0 +1,116 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(120deg, #eee8ff, #e5f1ff);
+    font-family: Arial;
+    color: #303653;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    width: 90%;
+    max-width: 650px;
+    padding: 30px;
+    text-align: center;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px #0002;
+}
+
+h1 {
+    color: #6556b5;
+}
+
+.scores {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+    margin: 25px;
+}
+
+.scores p {
+    font-size: 30px;
+    color: #6556b5;
+    font-weight: bold;
+}
+
+.choix {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.choixBtn {
+    width: 120px;
+    padding: 15px;
+    background: #f0edff;
+    color: #303653;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 25px;
+}
+
+.choixBtn:hover {
+    background: #dcd5ff;
+    transform: translateY(-5px);
+}
+
+.choixBtn span {
+    display: block;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+#resultat {
+    color: #6556b5;
+    margin: 25px;
+}
+
+#rejouer {
+    background: #6556b5;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+ul {
+    text-align: left;
+    color: #666;
+}
+
+li {
+    margin: 10px;
+}
+
+@media(max-width: 480px) {
+    .container {
+        padding: 20px 10px;
+    }
+
+    .choix {
+        gap: 5px;
+    }
+
+    .choixBtn {
+        width: 32%;
+        padding: 10px 5px;
+    }
+
+    .scores {
+        gap: 20px;
+    }
+}

@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pierre Feuille Ciseaux</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Pierre - Feuille - Ciseaux</h1>
+    <p>Jouez contre l'ordinateur !</p>
+
+    <div class="scores">
+
+        <div>
+            <h3>Vous</h3>
+            <p id="scoreJoueur">0</p>
+        </div>
+
+        <h2>VS</h2>
+
+        <div>
+            <h3>Ordinateur</h3>
+            <p id="scoreOrdinateur">0</p>
+        </div>
+
+    </div>
+
+    <h3 id="manche">Manche 1 / 5</h3>
+
+    <div class="choix">
+
+        <button id="pierre" class="choixBtn">
+            ✊
+            <span>Pierre</span>
+        </button>
+
+        <button id="feuille" class="choixBtn">
+            ✋
+            <span>Feuille</span>
+        </button>
+
+        <button id="ciseaux" class="choixBtn">
+            ✌️
+            <span>Ciseaux</span>
+        </button>
+
+    </div>
+
+    <h2 id="resultat">À vous de jouer !</h2>
+
+    <p id="details">Choisissez votre coup.</p>
+
+    <button id="rejouer">Rejouer / Réinitialiser</button>
+
+    <h3>Historique des manches</h3>
+
+    <ul id="historique"></ul>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
