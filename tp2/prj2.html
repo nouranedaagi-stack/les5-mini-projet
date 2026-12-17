@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Jardin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>Le Jardin</h2>
+        <button id="menuBtn">☰</button>
+
+        <div id="menu">
+            <a href="#accueil">Accueil</a>
+            <a href="#carte">Notre carte</a>
+            <a href="#apropos">À propos</a>
+            <a href="#reservation">Réservation</a>
+        </div>
+    </nav>
+</header>
+
+<section id="accueil" class="hero">
+    <h1>Bienvenue au Jardin</h1>
+    <p>Une cuisine délicieuse et une ambiance chaleureuse.</p>
+    <a href="#carte" class="btn">Découvrir notre carte</a>
+</section>
+
+<section id="carte">
+    <h2>Notre carte</h2>
+
+    <div class="plats">
+
+        <div class="plat">
+            <img src="images/pates.jpg" alt="Pâtes crémeuses">
+            <h3>Pâtes crémeuses</h3>
+            <p>Pâtes fraîches et sauce maison.</p>
+            <strong>24 DT</strong>
+        </div>
+
+        <div class="plat">
+            <img src="images/salade.jpg" alt="Salade fraîche">
+            <h3>Salade fraîche</h3>
+            <p>Légumes frais et sauce légère.</p>
+            <strong>18 DT</strong>
+        </div>
+
+        <div class="plat">
+            <img src="images/grillade.jpg" alt="Assiette grillée">
+            <h3>Assiette grillée</h3>
+            <p>Viande grillée et légumes.</p>
+            <strong>32 DT</strong>
+        </div>
+
+        <div class="plat">
+            <img src="images/pizza.jpg" alt="Pizza maison">
+            <h3>Pizza maison</h3>
+            <p>Tomate, fromage et basilic.</p>
+            <strong>22 DT</strong>
+        </div>
+
+    </div>
+</section>
+
+<section id="apropos">
+    <h2>À propos</h2>
+    <p>
+        Notre restaurant propose des plats préparés
+        avec des ingrédients frais dans une ambiance agréable.
+    </p>
+</section>
+
+<section id="reservation">
+    <h2>Réserver une table</h2>
+
+    <form id="reservationForm">
+
+        <label for="nom">Votre nom</label>
+        <input type="text" id="nom">
+
+        <label for="date">Date</label>
+        <input type="date" id="date">
+
+        <label for="personnes">Nombre de personnes</label>
+        <input type="number" id="personnes">
+
+        <button type="submit">Réserver</button>
+        <p id="resultat"></p>
+
+    </form>
+</section>
+
+<footer>
+    <h3>Le Jardin</h3>
+    <p>Adresse : Tunis</p>
+    <p>Horaires : 12h00 - 23h00</p>
+    <p>Téléphone : 71 000 000</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
